@@ -22,3 +22,5 @@ machine.
 </ul>
 
 Write-ups that are not tools live under [Posts]({{ "/posts/" | relative_url }}).
+
+<script src="{{ '/assets/js/benzene-snow.js' | relative_url }}" defer></script>
