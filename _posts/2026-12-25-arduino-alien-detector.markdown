@@ -14,12 +14,22 @@ A few things I learned:
   - The servo takes a lot of power, so it needs a power source separate from USB attached to the Arduino. The ground must be shared, or the signals get scrambled.
  - Working with a display, even as small as 128x64, still takes a lot of RAM, so you have to use tricks not to keep objects in memory all the time. 
 
+## Hardware:
+ - Arduino Uno
+ - Ultrasonic Distance Sensor HC-SR04 
+ - MG90S Servo 
+ - SSD1315 OLED display 
+
+
+## Design
+
 <div style="position: relative; width: 100%; padding-top: calc(max(56.25%, 400px));">
   <iframe src="https://app.cirkitdesigner.com/project/24b8403f-d5eb-4c08-b446-a77f61ab2d1b?view=interactive_preview" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"></iframe>
 </div>
 <p style="margin-top: 5px;">Edit this project interactively in <a href="https://app.cirkitdesigner.com/project/24b8403f-d5eb-4c08-b446-a77f61ab2d1b" target="_blank">Cirkit Designer</a>.</p>
 
 
+## Code
 ``` c
 // VCC(Red wire) - 5V
 // SIG(yellow/orange) - D8
